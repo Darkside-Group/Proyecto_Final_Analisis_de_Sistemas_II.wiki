@@ -111,6 +111,7 @@ Para la implementación del proyecto "PetCare", se ha seguido una metodología �
 
 ## Diagramas UML
 - **Diagrama de Casos de Uso:** Identifica las funcionalidades principales del sistema desde la perspectiva del usuario.
+![Casos deUso](https://drive.google.com/file/d/12VML0AZREfID2cGFhKE5DQ8Z-PXHN6Rp/view?usp=drive_link)
 - **Diagrama de Clases:** Modela las clases del sistema y sus relaciones.
 - **Diagrama de Secuencia:** Modela las interacciones en escenarios específicos.
 - **Diagrama de Actividad:** Modela el flujo de trabajo dentro del sistema.
